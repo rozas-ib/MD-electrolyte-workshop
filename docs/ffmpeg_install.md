@@ -1,0 +1,1 @@
+winget install -e --id Gyan.FFmpeg --accept-package-agreements --accept-source-agreements; $env:Path = [System.Environment]::GetEnvironmentVariable("Path","Machine") + ";" + [System.Environment]::GetEnvironmentVariable("Path","User"); ffmpeg -version
